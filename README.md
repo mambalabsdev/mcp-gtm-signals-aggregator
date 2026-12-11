@@ -75,7 +75,7 @@ Every input the tool accepts, generated from the server's own tool list.
 
 ## Output
 
-The tool returns the actor's flat JSON row for the scanned company, including the composite GTM score, a recommended action, the underlying hiring and tech-stack signals, and an optional summary. See the Apify Store page for the full output schema.
+The tool returns the actor's flat JSON row for the scanned company, including the composite GTM score, a recommended action, the underlying hiring and tech-stack signals, the freshest signal source and its age in days (`freshest_signal`, `freshest_signal_days`), and an optional summary. See the Apify Store page for the full output schema.
 
 ## Example output
 
@@ -91,6 +91,8 @@ The tool returns the actor's flat JSON row for the scanned company, including th
   "crm_detected": "salesforce",
   "tech_stack_signal": "high",
   "gtm_tool_count": 5,
+  "freshest_signal": "hiring",
+  "freshest_signal_days": 3,
   "run_date": "2026-05-28"
 }
 ```
@@ -100,6 +102,7 @@ The tool returns the actor's flat JSON row for the scanned company, including th
 - Combines hiring signals and tech stack detection in a single call
 - Flat row with composite_score, composite_signal, and recommended_action
 - Optional plain-English gtm_signal_summary
+- `freshest_signal` and `freshest_signal_days`: which source fired most recently and how many days ago
 - Designed for AI agent consumption
 
 ## What this server does and does not do
