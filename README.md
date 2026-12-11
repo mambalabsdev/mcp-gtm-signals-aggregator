@@ -6,6 +6,8 @@
 
 An MCP server that rolls a company's go-to-market signals into one composite score. It wraps the Mamba Labs GTM Signals Aggregator actor on Apify and returns a Clay-ready flat JSON row to any MCP client.
 
+![GTM Signals Aggregator output sample](docs/screenshots/b2b-buying-signals-hiring-tech-stack-intent-for-clay.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
